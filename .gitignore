@@ -1,0 +1,40 @@
+# AI Models (2+ GB)
+backend/ai_models/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# Node
+node_modules/
+frontend/dist/
+
+# Database
+*.db
+
+# Environment
+.env
+!frontend/.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Build
+*.spec
+build/
